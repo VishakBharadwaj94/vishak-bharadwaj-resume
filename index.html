@@ -587,7 +587,7 @@
     </div>
     <h1 class="hero-name">Vishak<br>Bharadwaj S</h1>
     <p class="hero-sub">
-      ML Engineer with 6+ years building data-driven systems across recommendation, deep learning, GenAI, and MLOps — from signal pipelines and ranking models to LLM-powered annotation and production monitoring at scale, delivering measurable engagement lifts and production-grade systems serving 100M+ users.
+      ML Engineer with 6+ years building data-driven systems across recommendation, deep learning, GenAI, and MLOps — from signal pipelines and ranking models to multimodal retrieval and automated content guardrails and production monitoring at scale, delivering measurable engagement lifts and production-grade systems serving 100M+ users.
     </p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#contact">Get in touch</a>
@@ -624,10 +624,10 @@
         <div class="job-company">Glance · Bengaluru, India</div>
         <ul class="job-bullets">
           <li><strong>Hybrid Recommendation Engine:</strong> Designed and deployed a dual-track ranking pipeline that dynamically routes users based on data density — owning the Samsung channel (40M users) within a 150M-user platform. Powered the "dense" track with Gemini-enriched content embeddings, a Two-Tower retrieval model, and an LGBM ranker, while gracefully handling cold-start "sparse" users using Wilson's lower bound popularity and recency signals. Achieved a <strong>40% lift in interactions</strong> — notable for a locked-in lock screen product where users never actively opt in.</li>
+          <li><strong>Multimodal Content Pipeline:</strong> Rebuilt lock-screen card generation from raw news ingest — indexed source imagery as Gemini multimodal embeddings in Pinecone with structured metadata, and embedded headline + description into the same joint space to retrieve screen-appropriate visuals by semantic match rather than source pairing. Fanned <strong>4–5K source cards into ~60K localised variants</strong> across languages, regions and device models.</li>
+          <li><strong>Automated Content Guardrails:</strong> VLM-extracted structured attributes per image — subject count, face occlusion, composition/centering, alcohol, non-vegetarian food — gated every variant before render, replacing manual review at 60K-variant scale. Region-conditional selection policy surfaced locally relevant subjects per market with global-popularity overrides; cards entered ranking through a controlled exposure ramp.</li>
           <li><strong>Signal Extraction &amp; Data Pipeline:</strong> Iterated extensively on high-volume, noisy event logs (150M+ user signals) to isolate clean, high-intent engagement signals, ensuring downstream ML models were trained on accurate behavioral data. 30-min hourly batch pipelines; sub-250ms online serving latency.</li>
-          <li><strong>Infrastructure (Vertex AI → GKE):</strong> Built online and offline serving pipelines on Vertex AI with Vertex Feature Store; migrated to GKE + Argo CD for cost efficiency; wrote Golang prediction services and model controllers; instrumented with OpenTelemetry and Grafana.</li>
           <li><strong>Experimentation (Alchemist):</strong> Contributed to an internal A/B testing platform; derived minimum sample sizes from inference/confidence equations to ensure statistical significance before shipping ranking changes.</li>
-          <li><strong>AI Annotation Setup:</strong> POC for annotation workflows; GenAI-based image metadata tagging with LLMs and prompt engineering for category classification; drove annotation cleanup and cost reduction.</li>
         </ul>
       </div>
 
@@ -763,7 +763,9 @@
           <span class="tag">Pandas · NumPy</span>
           <span class="tag">PySpark</span>
           <span class="tag">Vertex AI</span>
+          <span class="tag">Pinecone</span>
           <span class="tag">GKE</span>
+          <span class="tag">Argo CD</span>
           <span class="tag">OpenTelemetry</span>
           <span class="tag">Grafana</span>
           <span class="tag">SHAP / LIME</span>
