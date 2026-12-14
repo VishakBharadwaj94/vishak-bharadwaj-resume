@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Vishak Bharadwaj S — Machine Learning Engineer based in Bengaluru. Open to new opportunities." />
-  <title>Vishak Bharadwaj S — ML Engineer</title>
+  <meta name="description" content="Vishak Bharadwaj S – Machine Learning Engineer based in Bengaluru. Open to new opportunities." />
+  <title>Vishak Bharadwaj S – ML Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -586,9 +586,7 @@
       ML Engineer III
     </div>
     <h1 class="hero-name">Vishak<br>Bharadwaj S</h1>
-    <p class="hero-sub">
-      ML Engineer with 6+ years building data-driven systems across recommendation, deep learning, GenAI, and MLOps — from signal pipelines and ranking models to agentic multimodal content pipelines — LLM-driven generation with automated validation and policy gating — and production monitoring at scale, delivering measurable engagement lifts and production-grade systems serving 100M+ users.
-    </p>
+    <p class="hero-sub">Machine Learning Engineer with 8+ years building production recommendation, multimodal AI, and monitoring systems. Owns the Samsung recommendation channel (~40M users) within a 150M-user platform, with experience spanning ML architecture, distributed data pipelines, online serving, experimentation, and reliability. Mentors engineers and drives architecture decisions across production ML systems.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#contact">Get in touch</a>
       <a class="btn btn-outline" href="Vishak_Bharadwaj_Resume.pdf" download>
@@ -610,7 +608,7 @@
 <section id="experience" class="section">
   <div class="container">
     <div class="section-header fade-in">
-      <div class="eyebrow">01 — Experience</div>
+      <div class="eyebrow">01 – Experience</div>
       <h2 class="section-title">Work History</h2>
     </div>
     <div class="timeline">
@@ -619,46 +617,45 @@
         <div class="t-dot"></div>
         <div class="job-header">
           <div class="job-title">Machine Learning Engineer <span style="font-weight:500;color:var(--text-secondary);">II → III</span></div>
-          <div class="job-date">Jun 2022 — Present</div>
+          <div class="job-date">Jun 2022 – Present</div>
         </div>
         <div class="job-company">Glance · Bengaluru, India</div>
         <ul class="job-bullets">
-          <li><strong>Hybrid Recommendation Engine:</strong> Designed and deployed a dual-track ranking pipeline that dynamically routes users based on data density — owning the Samsung channel (40M users) within a 150M-user platform. Powered the "dense" track with Gemini-enriched content embeddings, a Two-Tower retrieval model, and an LGBM ranker, while gracefully handling cold-start "sparse" users using Wilson's lower bound popularity and recency signals. Achieved a <strong>40% lift in explicit engagement</strong> (user-initiated actions, not incidental impressions) — notable for a locked-in lock screen product where users never actively opt in.</li>
-          <li><strong>Multimodal Content Pipeline:</strong> Rebuilt lock-screen card generation from raw news ingest — indexed source imagery as Gemini multimodal embeddings in Pinecone with structured metadata, and embedded headline + description into the same joint space to retrieve screen-appropriate visuals by semantic match rather than source pairing. Fanned <strong>4–5K source cards into ~60K localised variants</strong> across languages, regions and device models.</li>
-          <li><strong>Automated Content Guardrails:</strong> VLM-extracted structured attributes per image — subject count, face occlusion, composition/centering, alcohol, non-vegetarian food — gated every variant before render, replacing manual review at 60K-variant scale. Region-conditional selection policy surfaced locally relevant subjects per market with global-popularity overrides; cards entered ranking through a controlled exposure ramp.</li>
-          <li><strong>Signal Extraction &amp; Data Pipeline:</strong> Iterated extensively on high-volume, noisy event logs (150M+ user signals) to isolate clean, high-intent engagement signals, ensuring downstream ML models were trained on accurate behavioral data. 30-min hourly batch pipelines; sub-250ms online serving latency.</li>
-          <li><strong>Experimentation (Alchemist):</strong> Contributed to an internal A/B testing platform; derived minimum sample sizes from inference/confidence equations to ensure statistical significance before shipping ranking changes.</li>
-        </ul>
+            <li><strong>Recommendation ownership:</strong> Owned the Samsung channel (~40M users) within a 150M-user platform; designed a production hybrid recommender combining Gemini-enriched embeddings, a two-tower affinity model, LightGBM ranking, and a popularity/recency-based sparse-user fallback. Delivered a <strong>40% relative lift in explicit engagement</strong> over the sparse-model baseline in a month-long A/B experiment designed with 70% statistical power and 95% confidence.</li>
+            <li><strong>Distributed data engineering:</strong> Built batch and online pipelines processing <strong>billions of event records</strong> using PySpark, Google Cloud Dataproc, Kubernetes, and Pub/Sub. Hourly batches completed in ~30 minutes; user features refreshed daily and breaking-news content became available within ~1 hour of source publication.</li>
+            <li><strong>Production ML &amp; reliability:</strong> Delivered Go-based serving with GKE, Vertex AI, and Argo CD; monitored throughput, latency, errors, drift, engagement, and pipeline failures using Grafana and OpenTelemetry. Participated in production on-call rotations using Opsgenie; performed root-cause analysis of widespread missing/NaN features using ML-based diagnostics, tracing the issue to an SDK problem.</li>
+            <li><strong>Architectural leadership (multimodal content pipeline):</strong> Drove the transition from manual content tagging to LLM/VLM-based automated classification and policy guardrails. Indexed source imagery as Gemini multimodal embeddings in Pinecone and embedded headline + description into the same joint space, retrieving screen-appropriate visuals by semantic match rather than source pairing. VLM-extracted attributes (subject count, framing, brand-safety and cultural-compliance signals) gated every variant before render, replacing manual review as <strong>4–5K source cards expanded into ~60K localized variants</strong>. Recommendation, content-generation, and tagging systems remain in production.</li>
+            <li><strong>Evaluation &amp; experimentation:</strong> Evaluated ranking with offline NDCG@K, Recall@K, and CTR@1; monitored online VSC/DAU and guardrails. Contributed to the internal Alchemist A/B testing platform and experiment sample-size design.</li>
+            <li><strong>Mentoring &amp; technical influence:</strong> Mentored <strong>3 ML engineering interns</strong> who delivered end-to-end features; participated in architecture/design reviews and conducted technical ML hiring interviews.</li>
+          </ul>
       </div>
 
       <div class="timeline-item fade-in">
         <div class="t-dot past"></div>
         <div class="job-header">
           <div class="job-title">Machine Learning Engineer I</div>
-          <div class="job-date">Nov 2020 — Jun 2022</div>
+          <div class="job-date">Nov 2020 – Jun 2022</div>
         </div>
         <div class="job-company">Censius AI · Bangalore, India</div>
         <ul class="job-bullets">
-          <li><strong>Explainability Module:</strong> Used SHAP and LIME to explain model predictions and provide insight into why models produce the outputs they do; logged and monitored using MLflow, Prometheus, WhyLogs and Grafana.</li>
-          <li><strong>Drift Prediction Module:</strong> Created APIs for continuous monitoring of model performance and production data; monitored data and concept drift with custom code and WhyLogs; built data quality, drift and performance monitors on Prefect / Airflow jobs.</li>
-          <li><strong>Deployment &amp; Infrastructure:</strong> Containerized and deployed using Docker, GitHub Actions and AWS ECS; orchestrated workloads on Kubernetes.</li>
-          <li><strong>ML Lifecycle:</strong> Worked across the full ML lifecycle — from model onboarding and deployment to post-production monitoring — enabling clients to detect model degradation early and act on it.</li>
-        </ul>
+            <li><strong>Explainability:</strong> Built SHAP/LIME-based prediction explanations and integrated experiment tracking and monitoring with MLflow, WhyLogs, Prometheus, and Grafana.</li>
+            <li><strong>Monitoring pipelines:</strong> Developed APIs for production model performance and data/concept drift monitoring; orchestrated data-quality, drift, and performance checks with Prefect/Airflow.</li>
+            <li><strong>Production deployment:</strong> Containerized and deployed services using Docker, GitHub Actions, and AWS ECS; orchestrated Kubernetes workloads and supported the ML lifecycle from model onboarding through production monitoring.</li>
+          </ul>
       </div>
 
       <div class="timeline-item fade-in">
         <div class="t-dot past"></div>
         <div class="job-header">
-          <div class="job-title">Machine Learning Intern <span style="font-weight:500;color:var(--text-secondary);">→ Jr Machine Learning Engineer</span></div>
-          <div class="job-date">Jul 2018 — Oct 2020</div>
+          <div class="job-title">Jr Machine Learning Engineer</div>
+          <div class="job-date">Jul 2017 – Oct 2020</div>
         </div>
         <div class="job-company">Omni-Eye / The Valley Edutech · Bangalore, Karnataka</div>
         <ul class="job-bullets">
-          <li>Built models for security systems for the <strong>Omni-Eye</strong> platform.</li>
-          <li><strong>Eye In the Sky — Real-time Image Processing:</strong> uses stacked deep learning models to process images for object detection, facial recognition and plate detection. MTCNN network for facial detection; finetuned PyTorch models for the facial recognition aspect. OCR and data pipelines for object detection and plate recognition. Tracked project progress with MLflow.</li>
-          <li><strong>Image Search &amp; Clustering:</strong> Created, trained and finetuned a CNN autoencoder that converts unlabelled images into feature vectors; inserted into KNN and LSH (Locality Sensitive Hashing) for fast similarity search and into unsupervised clustering algorithms to group image data.</li>
-          <li><strong>Student Platform &amp; Instruction:</strong> Developed a portal for tracking student progress (Flask, MongoDB) with GitHub commit-tracking APIs; instructed Python, ML and Deep Learning cohorts with a code-first, project-oriented approach.</li>
-        </ul>
+            <li><strong>Production computer vision:</strong> Built security-system models for Omni-Eye spanning object detection, face recognition, and license-plate detection/OCR; used MTCNN, fine-tuned PyTorch models, and MLflow experiment tracking.</li>
+            <li><strong>Image retrieval:</strong> Trained a CNN autoencoder to embed unlabeled images for KNN/LSH similarity search and unsupervised clustering.</li>
+            <li><strong>Backend engineering:</strong> Developed a Flask/MongoDB student-progress portal with GitHub commit-tracking APIs; instructed Python, ML, and deep-learning cohorts through project-based learning.</li>
+          </ul>
       </div>
 
     </div>
@@ -666,77 +663,19 @@
 </section>
 
 <!-- ── PROJECTS ── -->
-<section id="projects" class="section">
-  <div class="container">
-    <div class="section-header fade-in">
-      <div class="eyebrow">02 — Projects</div>
-      <h2 class="section-title">Notable Work</h2>
-    </div>
-    <div class="projects-grid">
-
-      <div class="project-card fade-in">
-        <span class="project-tag">ERAv4 · AWS EC2</span>
-        <div class="project-name">ResNet50 on ImageNet-1k from Scratch</div>
-        <div class="project-desc">Trained ResNet50 without pretrained weights on full ImageNet-1k on AWS EC2 — completed by <strong>~10,000 people globally</strong>. Achieved 75%+ top-1 accuracy. Deployed as a live demo on HuggingFace Spaces.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Chrome Extension</span>
-        <div class="project-name">YouSum — AI YouTube Summarizer</div>
-        <div class="project-desc">Chrome extension that extracts transcripts from YouTube videos and generates streaming summaries via Claude and ChatGPT APIs. Supports 5 detail levels, background generation, persistent storage, and markdown rendering. <a href="https://github.com/VishakBharadwaj94/yousum" target="_blank" rel="noopener" style="color:var(--accent);">GitHub ↗</a></div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Andrew Ng · C4</span>
-        <div class="project-name">YOLO Object Detection</div>
-        <div class="project-desc">Implemented the YOLO algorithm for real-time object detection on an autonomous driving dataset — bounding box prediction, IoU, and non-max suppression from scratch.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Andrew Ng · C4</span>
-        <div class="project-name">Face Recognition with FaceNet</div>
-        <div class="project-desc">One-shot face verification system using the FaceNet architecture and triplet loss.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Flask · Gemini AI</span>
-        <div class="project-name">Poetry Analysis Studio</div>
-        <div class="project-desc">Flask web app that uses Google Gemini to analyse submitted poems and generate examples across 4 forms (Haiku, Sonnet, Limerick, Free Verse) with detailed literary analysis. <a href="https://github.com/VishakBharadwaj94/poetry-analysis-app" target="_blank" rel="noopener" style="color:var(--accent);">GitHub ↗</a></div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Andrew Ng · C5</span>
-        <div class="project-name">Neural Machine Translation with Attention</div>
-        <div class="project-desc">Seq2seq model with an attention mechanism for translation, learning to focus on relevant input positions at each decoding step.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Andrew Ng · C5</span>
-        <div class="project-name">Trigger Word Detection</div>
-        <div class="project-desc">Constructed a custom speech dataset and implemented wake-word detection using a GRU-based model in TensorFlow and pydub.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Kaggle · Top 0.4%</span>
-        <div class="project-name">Rossmann Store Sales Prediction</div>
-        <div class="project-desc">Deep network of embedding layers achieving 10% RMSPE. Ranked <strong>11th out of 3,000+ teams</strong>.</div>
-      </div>
-
-      <div class="project-card fade-in">
-        <span class="project-tag">Kaggle · Top 0.4%</span>
-        <div class="project-name">BlueBook for Bulldozers</div>
-        <div class="project-desc">Random Forest Regressor achieving RMSLE of 0.2214. Ranked <strong>2nd out of 476 teams</strong> — second-lowest error in the competition.</div>
-      </div>
-
-    </div>
-  </div>
-</section>
+<section id="projects" class="section"><div class="container">
+<div class="section-header fade-in"><div class="eyebrow">02 – Independent Achievements</div><h2 class="section-title">Selected Achievements</h2></div>
+<div class="projects-grid">
+<div class="project-card fade-in"><span class="project-tag">Independent · AWS EC2</span><div class="project-name">ResNet50 on ImageNet-1k</div><div class="project-desc">Trained from scratch without pretrained weights; achieved 75%+ top-1 accuracy.</div></div>
+<div class="project-card fade-in"><span class="project-tag">Kaggle</span><div class="project-name">Rossmann Store Sales</div><div class="project-desc">Ranked 11th out of 3,000+ teams; 10% RMSPE.</div></div>
+<div class="project-card fade-in"><span class="project-tag">Kaggle</span><div class="project-name">BlueBook for Bulldozers</div><div class="project-desc">Ranked 2nd out of 476 teams; 0.2214 RMSLE.</div></div>
+</div></div></section>
 
 <!-- ── SKILLS ── -->
 <section id="skills" class="section">
   <div class="container">
     <div class="section-header fade-in">
-      <div class="eyebrow">03 — Skills</div>
+      <div class="eyebrow">03 – Skills</div>
       <h2 class="section-title">Toolkit</h2>
     </div>
     <div class="skills-layout">
@@ -746,6 +685,7 @@
           <span class="tag">Machine Learning</span>
           <span class="tag">Recommendation Systems</span>
           <span class="tag">Deep Learning</span>
+          <span class="tag">Generative AI</span>
           <span class="tag">MLOps</span>
           <span class="tag">Model Monitoring</span>
           <span class="tag">Agentic AI</span>
@@ -780,57 +720,13 @@
 <section id="education" class="section">
   <div class="container">
     <div class="section-header fade-in">
-      <div class="eyebrow">04 — Background</div>
-      <h2 class="section-title">Education &amp; Certifications</h2>
+      <div class="eyebrow">04 – Background</div>
+      <h2 class="section-title">Education</h2>
     </div>
     <div class="edu-card fade-in">
-      <div class="edu-degree">Bachelor of Engineering</div>
+      <div class="edu-degree">Bachelor of Engineering in Computer Science</div>
       <div class="edu-school">B M S College of Engineering · Bangalore</div>
-      <div class="edu-date">2012 — 2016</div>
-    </div>
-    <div class="cert-card fade-in">
-      <div class="cert-header">
-        <div class="cert-icon">🎓</div>
-        <div>
-          <div class="cert-name">Deep Learning Specialization</div>
-          <div class="cert-issuer">Andrew Ng · deeplearning.ai / Coursera · 5 courses</div>
-        </div>
-      </div>
-      <ul class="cert-courses">
-        <li><span class="course-num">C1</span> Neural Networks and Deep Learning</li>
-        <li><span class="course-num">C2</span> Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization</li>
-        <li><span class="course-num">C3</span> Structuring Machine Learning Projects</li>
-        <li><span class="course-num">C4</span> Convolutional Neural Networks</li>
-        <li><span class="course-num">C5</span> Sequence Models</li>
-      </ul>
-    </div>
-    <div class="cert-card fade-in" style="margin-top: 1.25rem;">
-      <div class="cert-header">
-        <div class="cert-icon">🧠</div>
-        <div>
-          <div class="cert-name">END2 — Extensive NLP via Deep Models</div>
-          <div class="cert-issuer">The School of AI</div>
-        </div>
-      </div>
-      <ul class="cert-courses">
-        <li><span class="course-num">NLP</span> Transformers, attention mechanisms, BERT, GPT-1/2/3</li>
-        <li><span class="course-num">NLP</span> PyTorch for NLP, embeddings, and modern language modelling</li>
-        <li><span class="course-num">NLP</span> Retrieval-augmented generation techniques</li>
-      </ul>
-    </div>
-    <div class="cert-card fade-in" style="margin-top: 1.25rem;">
-      <div class="cert-header">
-        <div class="cert-icon">🚀</div>
-        <div>
-          <div class="cert-name">ERAv4 — Extensive &amp; Reimagined AI Program</div>
-          <div class="cert-issuer">The School of AI</div>
-        </div>
-      </div>
-      <ul class="cert-courses">
-        <li><span class="course-num">LLM</span> End-to-end LLM pretraining and instruction tuning from scratch</li>
-        <li><span class="course-num">LLM</span> Quantization-Aware Training (QAT), RLHF, and Vision-Language Models (CLIP)</li>
-        <li><span class="course-num">LLM</span> Multi-GPU CNN training on ImageNet; transformer architecture deep-dives</li>
-      </ul>
+      <div class="edu-date">2012 – 2016</div>
     </div>
   </div>
 </section>
@@ -839,7 +735,7 @@
 <section id="contact" class="section">
   <div class="container">
     <div class="section-header fade-in">
-      <div class="eyebrow">05 — Contact</div>
+      <div class="eyebrow">05 – Contact</div>
       <h2 class="section-title">Get In Touch</h2>
     </div>
     <div class="contact-grid">
